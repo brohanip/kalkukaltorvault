@@ -1,0 +1,43 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565C0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D47A1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#logoBg)"/>
+  
+  <!-- Icon on left -->
+  <g transform="translate(100, 50)">
+    <rect width="300" height="300" rx="30" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="3"/>
+    
+    <!-- Calculator screen -->
+    <rect x="30" y="50" width="240" height="100" rx="8" fill="#263238"/>
+    
+    <!-- Lock symbol -->
+    <circle cx="150" cy="120" r="35" fill="#FFD700" stroke="#FF8F00" stroke-width="3"/>
+    <circle cx="150" cy="120" r="22" fill="#1565C0"/>
+    <rect x="135" y="120" width="30" height="35" fill="#1565C0"/>
+    <circle cx="150" cy="150" r="12" fill="#FFD700"/>
+    
+    <!-- Buttons -->
+    <g fill="#1976D2">
+      <rect x="50" y="180" width="50" height="50" rx="8"/>
+      <rect x="120" y="180" width="50" height="50" rx="8"/>
+      <rect x="190" y="180" width="50" height="50" rx="8" fill="#FF9800"/>
+      
+      <rect x="50" y="245" width="50" height="50" rx="8"/>
+      <rect x="120" y="245" width="50" height="50" rx="8"/>
+      <rect x="190" y="245" width="50" height="50" rx="8" fill="#FF9800"/>
+    </g>
+  </g>
+  
+  <!-- Text on right -->
+  <g transform="translate(450, 150)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">Kalkulator</text>
+    <text x="0" y="80" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFD700">Vault</text>
+  </g>
+</svg>
+

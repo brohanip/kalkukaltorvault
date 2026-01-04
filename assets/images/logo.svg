@@ -1,0 +1,62 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565C0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D47A1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#blueGradient)" stroke="#0A3D91" stroke-width="4"/>
+  
+  <!-- Vault door/base -->
+  <rect x="156" y="180" width="200" height="250" rx="15" fill="#2E7D32" stroke="#1B5E20" stroke-width="3"/>
+  
+  <!-- Vault door inner design -->
+  <rect x="176" y="200" width="160" height="200" rx="10" fill="#388E3C" stroke="#1B5E20" stroke-width="2"/>
+  
+  <!-- Calculator screen area (behind vault door) -->
+  <rect x="190" y="220" width="132" height="80" rx="5" fill="#263238"/>
+  
+  <!-- Calculator display text (1+1=) -->
+  <text x="256" y="260" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#4CAF50" text-anchor="middle">1+1=</text>
+  <text x="256" y="290" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#81C784" text-anchor="middle">2</text>
+  
+  <!-- Calculator buttons grid -->
+  <circle cx="210" cy="330" r="12" fill="#546E7A"/>
+  <circle cx="240" cy="330" r="12" fill="#546E7A"/>
+  <circle cx="270" cy="330" r="12" fill="#546E7A"/>
+  <circle cx="300" cy="330" r="12" fill="#FF9800"/>
+  
+  <circle cx="210" cy="360" r="12" fill="#546E7A"/>
+  <circle cx="240" cy="360" r="12" fill="#546E7A"/>
+  <circle cx="270" cy="360" r="12" fill="#546E7A"/>
+  <circle cx="300" cy="360" r="12" fill="#FF9800"/>
+  
+  <circle cx="210" cy="390" r="12" fill="#546E7A"/>
+  <circle cx="240" cy="390" r="12" fill="#546E7A"/>
+  
+  <!-- Lock/keyhole at center of vault door -->
+  <circle cx="256" cy="340" r="25" fill="url(#goldGradient)" stroke="#FF8F00" stroke-width="3"/>
+  <circle cx="256" cy="340" r="15" fill="#1565C0"/>
+  <rect x="246" y="340" width="20" height="25" fill="#1565C0"/>
+  <circle cx="256" cy="360" r="8" fill="url(#goldGradient)"/>
+  
+  <!-- Lock shackle (top part) -->
+  <path d="M 280 315 Q 290 305 300 315 L 305 325 Q 300 335 290 340 L 280 340 L 275 325 Z" fill="url(#goldGradient)" stroke="#FF8F00" stroke-width="2"/>
+  
+  <!-- Shield/security symbol overlay -->
+  <path d="M 256 120 L 290 140 L 290 180 L 256 200 L 222 180 L 222 140 Z" fill="#FFC107" stroke="#FF8F00" stroke-width="3" opacity="0.9"/>
+  <path d="M 256 145 L 275 158 L 275 178 L 256 190 L 237 178 L 237 158 Z" fill="#1565C0"/>
+  
+  <!-- Numbers/calculations floating around -->
+  <text x="140" y="150" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#64B5F6" opacity="0.7">+</text>
+  <text x="380" y="150" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#64B5F6" opacity="0.7">-</text>
+  <text x="140" y="400" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#64B5F6" opacity="0.7">×</text>
+  <text x="380" y="400" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#64B5F6" opacity="0.7">÷</text>
+</svg>
+
